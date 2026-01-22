@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sridevi V | AI & IoT Developer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --glass: rgba(255, 255, 255, 0.1);
+            --glass-border: rgba(255, 255, 255, 0.2);
+            --primary: #6366f1;
+            --secondary: #a855f7;
+            --text: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        
+        body { 
+            background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
+            color: var(--text);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Decorative background blobs */
+        .blob {
+            position: fixed;
+            width: 400px;
+            height: 400px;
+            background: var(--primary);
+            filter: blur(100px);
+            border-radius: 50%;
+            z-index: -1;
+            opacity: 0.3;
+        }
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 40px 20px; }
+
+        /* Glass Cards */
+        .glass-card {
+            background: var(--glass);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 20px;
+            transition: 0.3s;
+        }
+
+        .glass-card:hover { border-color: var(--primary); transform: translateY(-5px); }
+
+        header { text-align: center; padding: 60px 0; }
+        header h1 { font-size: 3.5rem; letter-spacing: -1px; margin-bottom: 10px; }
+        header span { background: linear-gradient(to right, #6366f1, #a855f7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+
+        h2 { margin-bottom: 20px; font-size: 1.5rem; display: flex; align-items: center; gap: 10px; }
+        h2 i { color: var(--secondary); }
+
+        .skill-pill { display: inline-block; padding: 8px 16px; background: rgba(255,255,255,0.05); border-radius: 50px; margin: 5px; font-size: 0.9rem; border: 1px solid var(--glass-border); }
+        
+        .project-card h3 { color: var(--primary); margin-bottom: 10px; }
+        
+        .contact-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 24px;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: 600;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 768px) { header h1 { font-size: 2.5rem; } }
+    </style>
+</head>
+<body>
+
+    <div class="blob" style="top: -100px; left: -100px;"></div>
+    <div class="blob" style="bottom: -100px; right: -100px; background: var(--secondary);"></div>
+
+    <div class="container">
+        <header>
+            <h1>I'm <span>Sridevi V</span></h1>
+            <p>Aspiring AI/ML Developer | IoT & Automation Enthusiast</p>
+            <a href="mailto:srideviv0410@gmail.com" class="contact-btn"><i class="fas fa-envelope"></i> Let's Work Together</a>
+        </header>
+
+        <div class="grid">
+            <div class="glass-card">
+                <h2><i class="fas fa-laptop-code"></i> Technical Arsenal</h2>
+                <div class="skill-pill">Python (87% - IITB)</div>
+                <div class="skill-pill">C & Java</div>
+                <div class="skill-pill">HTML (IITB Certified)</div>
+                <div class="skill-pill">AI & ML</div>
+                <div class="skill-pill">IoT (Arduino Uno)</div>
+                <div class="skill-pill">SQL & MongoDB</div>
+            </div>
+
+            <div class="glass-card" style="grid-column: span 2;">
+                <h2><i class="fas fa-rocket"></i> Innovations</h2>
+                <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 15px;">
+                    <div class="project-card">
+                        <h3>Fire Fighter Robot</h3>
+                        <p>Autonomous robot using flame sensors and water pump for industrial safety.</p>
+                    </div>
+                    <div class="project-card">
+                        <h3>Accident Detection</h3>
+                        <p>Real-time location alerting system using GPS/GSM and Arduino Nano.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card">
+                <h2><i class="fas fa-graduation-cap"></i> Education</h2>
+                <p><strong>B.Sc. CS (AI & ML)</strong></p>
+                <p>NGM College | Score: 72%</p>
+                <br>
+                <p><strong>Higher Secondary</strong></p>
+                <p>Arokiamatha School | Score: 63.5%</p>
+            </div>
+
+            <div class="glass-card">
+                <h2><i class="fas fa-brain"></i> Competencies</h2>
+                <p>• Relationship Building</p>
+                <p>• Confidence & Drive</p>
+                <p>• Poster Making (Canva)</p>
+                <p>• Classical & Western Dance</p>
+            </div>
+
+            <div class="glass-card">
+                <h2><i class="fas fa-certificate"></i> Certifications</h2>
+                <p>• IBM: Getting Started with AI</p>
+                <p>• Infosys: Internet of Things</p>
+                <p>• IBM: Journey to Cloud</p>
+                <p>• Great Learning: Applications of AI</p>
+            </div>
+        </div>
+
+        <footer style="text-align: center; margin-top: 50px; opacity: 0.6;">
+            <p>&copy; 2026 Sridevi V | Udumalpet, Tamil Nadu</p>
+        </footer>
+    </div>
+
+</body>
+</html>
